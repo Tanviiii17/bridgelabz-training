@@ -16,10 +16,12 @@ src/
             │   ├── level1/
             │   └── level2/
             │
-            └── controlflow/
-                ├── level1/
-                ├── level2/
-                └── level3/
+            ├── controlflow/
+            │   ├── level1/
+            │   ├── level2/
+            │   └── level3/
+            │
+            └── ...
 ```
 
 ## Branch Structure
@@ -34,7 +36,8 @@ src/
 |---|---|---:|
 | Programming Element | Basic, Level 1, Level 2 | 38 |
 | Control Flow | Level 1, Level 2, Level 3 | 43 |
-| **Total** | | **81** |
+| Arrays | Level 1, Level 2 | 20 |
+| **Total** | | **101** |
 
 ## Development Guidelines
 
