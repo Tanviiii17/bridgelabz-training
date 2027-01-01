@@ -38,7 +38,8 @@ src/
 | Control Flow | Level 1, Level 2, Level 3 | 43 |
 | Arrays | Level 1, Level 2 | 20 |
 | Methods | Level 1, Level 2, Level 3 | 37 |
-| **Total** | | **138** |
+| Strings | Level 1, Level 2, Level 3 | 30 |
+| **Total** | | **168** |
 
 ## Development Guidelines
 
