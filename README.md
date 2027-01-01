@@ -44,3 +44,4 @@ bridgelabz-training/
 | 31-12-2026 | feature/core-programming | Added 37 Java Methods programs across Level 1, Level 2 and Level 3. Total Java programs increased to 138. | Fixed an extra closing brace in UniqueOTPGenerator.java; compilation successful. |
 | 01-01-2027 | feature/core-programming | Added 30 Java Strings programs across Level 1, Level 2 and Level 3. Total Java programs increased to 168. | Fixed extra closing braces in DeckOfCards.java and StringCalendarDisplay.java; compilation successful. |
 | 01-01-2027 | feature/core-programming | Added 12 extra Java String practice programs. Total Java programs increased to 180. | None |
+| 01-01-2027 | feature/core-programming | Added 13 Built-in Functions programs covering Date and Time and Logic Building. Total Java programs increased to 193. | None |
