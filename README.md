@@ -39,7 +39,8 @@ src/
 | Arrays | Level 1, Level 2 | 20 |
 | Methods | Level 1, Level 2, Level 3 | 37 |
 | Strings | Level 1, Level 2, Level 3 | 30 |
-| **Total** | | **168** |
+| Strings Extras | Extra Practice | 12 |
+| **Total** | | **180** |
 
 ## Development Guidelines
 
