@@ -32,7 +32,7 @@ src/
 
 ## Current Progress
 
-| Topic | Levels | Programs |
+| Topic | Levels / Categories | Programs |
 |---|---|---:|
 | Programming Element | Basic, Level 1, Level 2 | 38 |
 | Control Flow | Level 1, Level 2, Level 3 | 43 |
@@ -40,7 +40,8 @@ src/
 | Methods | Level 1, Level 2, Level 3 | 37 |
 | Strings | Level 1, Level 2, Level 3 | 30 |
 | Strings Extras | Extra Practice | 12 |
-| **Total** | | **180** |
+| Built-in Functions | Date and Time, Logic Building | 13 |
+| **Total** | | **193** |
 
 ## Development Guidelines
 
