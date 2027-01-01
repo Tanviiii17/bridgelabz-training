@@ -41,3 +41,4 @@ bridgelabz-training/
 | 24-12-2026 | feature/programming-element | Level 2 programming assignments | None |
 | 28-12-2026 | feature/core-programming | Restructured repository and organized 81 Java programs | None |
 | 28-12-2026 | feature/core-programming | Added 20 Arrays Level 1 and Level 2 programs. Total Java programs increased to 101. | Initial push rejected due to remote changes; resolved using rebase. |
+| 31-12-2026 | feature/core-programming | Added 37 Java Methods programs across Level 1, Level 2 and Level 3. Total Java programs increased to 138. | Fixed an extra closing brace in UniqueOTPGenerator.java; compilation successful. |
