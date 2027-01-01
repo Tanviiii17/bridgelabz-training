@@ -37,7 +37,8 @@ src/
 | Programming Element | Basic, Level 1, Level 2 | 38 |
 | Control Flow | Level 1, Level 2, Level 3 | 43 |
 | Arrays | Level 1, Level 2 | 20 |
-| **Total** | | **101** |
+| Methods | Level 1, Level 2, Level 3 | 37 |
+| **Total** | | **138** |
 
 ## Development Guidelines
 
